@@ -69,6 +69,8 @@ PRODUCT_IS_GTV_ALWAYSON ?= true
 endif
 
 ## Graphics
+TARGET_BOOTANIMATION_HALF_RES := true
+
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.opengles.deqp.level-2021-03-01.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.opengles.deqp.level-2021-03-01.xml
 
