@@ -38,6 +38,7 @@ blob_fixups: blob_fixups_user_type = {
         )
         .replace_needed('android.hardware.bluetooth.audio-V3-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so'),
     'vendor/lib/hw/hwcomposer.amlogic.so': blob_fixup()
+        .add_needed('libamgralloc_ext_shim.so')
         .add_needed('libui_shim.so'),
     'vendor/lib/libmeson_display_service.so': blob_fixup()
         .add_needed('libbase_shim.so')
