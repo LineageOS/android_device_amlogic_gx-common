@@ -1,4 +1,6 @@
 <mixer>
+  <ctl name="AIU HDMI CTRL SRC" value="I2S" />
+
   <ctl name="Audio hdmi-out mute" value="0" />
   <ctl name="PDM Gain" value="40" />
 
