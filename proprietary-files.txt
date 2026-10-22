@@ -74,30 +74,22 @@ recovery/system/bin/hw/android.hardware.fastboot-service.amlogic_recovery
 recovery/system/etc/init/android.hardware.fastboot-service.amlogic_recovery.rc
 recovery/system/etc/vintf/manifest/android.hardware.fastboot-service.amlogic.xml
 
-## Firmware video - from Dynalink/sti6130d350/sti6130d350:14/UKG3.240613.001/20250327:user/release-keys
-vendor/lib/firmware/video/h264_enc.bin|a8b5dc36034ad1c0a83d97bfe08811d38421882f
-
 ## Firmware video - from ohm source tar
 vendor/lib/firmware/video/video_ucode.bin|0cd8a7899dab6b2b5fbedbfe63a3432e7083838d
 
-## Graphics
-vendor/bin/hw/android.hardware.graphics.allocator-service
-vendor/etc/gralloc/cam.xml
-vendor/etc/gralloc/dpu.xml
-vendor/etc/gralloc/dpu_aeu.xml
-vendor/etc/gralloc/gpu.xml
-vendor/etc/gralloc/vpu.xml
-vendor/etc/init/android.hardware.graphics.allocator-V2-service.rc
-vendor/etc/vintf/manifest/manifest_allocator.xml
-vendor/etc/vintf/manifest/manifest_mapper.xml
-vendor/etc/vintf/manifest/mapper.arm.xml
-vendor/etc/mali_platform.config
-vendor/lib/hw/android.hardware.graphics.allocator-V2-arm.so
-vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so
-vendor/lib/hw/mapper.arm.so
-vendor/lib/arm.graphics-V4-ndk.so
-vendor/lib/arm.graphics-V5-ndk.so
-vendor/lib/libamgralloc_ext.so
+## Graphics - from HY300pro t950s_be311
+vendor/bin/hw/android.hardware.graphics.allocator@4.0-service|1fa34edfe036471535acb0e3ffc98ec761b6ebc2
+vendor/etc/gralloc/cam.xml|edd6bc76a1089905ebdda43712cbc9e6b97d943c
+vendor/etc/gralloc/dpu.xml|ecec48ab9e02a59f7c1e966f16fdfcdab9f8fd7d
+vendor/etc/gralloc/dpu_aeu.xml|031f84bd77d93b15d2d05310277c19cfa4f98832
+vendor/etc/gralloc/gpu.xml|e26e101b11a9987c056f92be51e39f6415c787cd
+vendor/etc/gralloc/vpu.xml|96f43f37d82f2258b1a2e14bfb05468a9209e84f
+vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc|0417d92e52088b42081845eddd3eecdba4213370
+vendor/lib/egl/libGLES_mali.so|21b8cb944eaa331197608041df2844f8c1a1b82a
+vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so|56d18ac619f45633bd317a9d3bf661e48070e502
+vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so|e76d463c264717b2acee424575c5665f27dbecc9
+vendor/lib/arm.graphics-V3-ndk.so|31320ae60c981caeabfb9608c766b60f35d5b90c
+vendor/lib/libamgralloc_ext.so|d01b519a40d21b81ddfe16467c68691d2d049bc9
 
 ## HDMI CEC
 vendor/bin/hw/android.hardware.tv.hdmi.cec-service.droidlogic
