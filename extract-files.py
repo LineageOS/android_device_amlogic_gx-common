@@ -1,4 +1,4 @@
-#!/usr/bin/env -S PYTHONPATH=../../../tools/extract-utils python3
+hwcomposer.amlogic.so#!/usr/bin/env -S PYTHONPATH=../../../tools/extract-utils python3
 #
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
@@ -37,12 +37,15 @@ blob_fixups: blob_fixups_user_type = {
             b'BluetoothAudioSession14GetAudioConfV3Ev',
         )
         .replace_needed('android.hardware.bluetooth.audio-V3-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so'),
+    'vendor/lib/hw/hwcomposer.amlogic.so': blob_fixup()
+        .add_needed('libui_shim.so'),
+    'vendor/lib/libmeson_display_service.so': blob_fixup()
+        .add_needed('libbase_shim.so')
+        .add_needed('libui_shim.so'),
     'vendor/lib/libamlaudiohal@7.0.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
     (
         'vendor/lib/hw/camera.amlogic.so',
-        'vendor/lib/hw/hwcomposer.amlogic.so',
-        'vendor/lib/libmeson_display_service.so',
         'vendor/lib/libscreencontrolservice.so'
     ): blob_fixup()
         .add_needed('libui_shim.so'),
