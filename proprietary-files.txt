@@ -4,7 +4,7 @@
 ## ATV permissions
 vendor/etc/permissions/android.software.cant_save_state.xml
 
-## Audio
+## Audio - from HY300pro t950s_be311
 vendor/bin/hw/android.hardware.audio.service-droidlogic
 vendor/etc/init/android.hardware.audio.service-droidlogic.rc
 vendor/lib/hw/audio.primary.amlogic.so
@@ -48,7 +48,7 @@ vendor/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc
 ## Camera
 vendor/lib/hw/camera.amlogic.so
 
-## Composer
+## Composer - from HY300pro t950s_be311
 vendor/bin/hw/android.hardware.graphics.composer@3.2-service.droidlogic
 vendor/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc
 vendor/etc/vintf/manifest/android.hardware.graphics.composer@3.2-service.droidlogic.xml
@@ -109,7 +109,7 @@ vendor/etc/init/sysfs_permissions.rc
 vendor/bin/modules_load
 vendor/etc/init/modules_load.rc
 
-## Media
+## Media - from HY300pro t950s_be311
 vendor/bin/hw/android.hardware.media.c2@1.2-service
 vendor/etc/init/android.hardware.media.c2@1.2-service.rc
 vendor/etc/seccomp_policy/android.hardware.amlogic.media.c2@1.2-extended-seccomp-policy
