@@ -16,6 +16,24 @@
       "message": "Why?",
       "revId": "dccfbf0a00219aeb23184c4728644aeb54b269ba",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86cddc89_52741c15",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 9
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-08T22:17:32Z",
+      "side": 1,
+      "message": "not needed, good catch, was part of testing smth.",
+      "parentUuid": "bf33a766_dbfb185a",
+      "revId": "dccfbf0a00219aeb23184c4728644aeb54b269ba",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
