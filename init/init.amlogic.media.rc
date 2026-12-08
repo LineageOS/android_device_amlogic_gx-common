@@ -25,7 +25,8 @@ on post-fs-data
 
 on fs
     insmod /vendor/lib/modules/media_clock.ko
-    insmod /vendor/lib/modules/firmware.ko
+    # The OP-TEE in GXL bootloaders cannot load the current firmware package
+    insmod /vendor/lib/modules/firmware.ko dos_tee_enabled=0
     insmod /vendor/lib/modules/pts_server.ko
     insmod /vendor/lib/modules/decoder_common.ko
     insmod /vendor/lib/modules/stream_input.ko
