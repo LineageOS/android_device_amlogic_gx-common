@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4ce624df_488c46d5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 8
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-08T18:41:19Z",
+      "side": 1,
+      "message": "Doesn\u0027t fit either.",
+      "range": {
+        "startLine": 7,
+        "startChar": 4,
+        "endLine": 7,
+        "endChar": 29
+      },
+      "revId": "0723d14aeea60872ab869bf899b64274cc03368a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6120e900_33ca59a6",
         "filename": "proprietary-files.txt",
         "patchSetId": 8
@@ -14,6 +37,30 @@
       "writtenOn": "2026-12-08T17:51:42Z",
       "side": 1,
       "message": "Remove this.",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 37
+      },
+      "revId": "0723d14aeea60872ab869bf899b64274cc03368a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e52f3e02_b1a72fa4",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 8
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-08T18:41:19Z",
+      "side": 1,
+      "message": "https://github.com/LineageOS/android_device_amlogic_common/commit/1d38e0772e63bb057dafb64a89821d4751abb478",
+      "parentUuid": "6120e900_33ca59a6",
       "range": {
         "startLine": 150,
         "startChar": 0,
