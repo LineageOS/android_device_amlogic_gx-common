@@ -93,6 +93,30 @@
       },
       "revId": "0723d14aeea60872ab869bf899b64274cc03368a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f310f154_6aaf7b09",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 8
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-08T19:31:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e52f3e02_b1a72fa4",
+      "range": {
+        "startLine": 150,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 37
+      },
+      "revId": "0723d14aeea60872ab869bf899b64274cc03368a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
