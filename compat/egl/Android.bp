@@ -1,0 +1,23 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libGLES_gx",
+    vendor: true,
+    compile_multilib: "32",
+    relative_install_path: "egl",
+    srcs: ["egl_shim.c"],
+    header_libs: [
+        "gl_headers",
+        "libcutils_headers",
+        "libnativebase_headers",
+        "libsystem_headers",
+    ],
+    shared_libs: [
+        "//vendor/amlogic/gx-common:libGLES_mali",
+        "libdl",
+        "liblog",
+    ],
+}
