@@ -36,6 +36,14 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libmeson_display_service.so': blob_fixup()
         .add_needed('libbase_shim.so')
         .add_needed('libui_shim.so'),
+    # Decode YCbCr_420_888 as NV21, the layout gralloc gives that format
+    'vendor/lib/libcodec2_aml_video_decoder.so': blob_fixup()
+        .binary_regex_replace(
+            b'\x23\x00\x00\x00\x00\x00\x00\x00\x23\x00\x00\x00\x00\x00\x00\x00'
+            b'NV12\x00\x00\x00\x00\x05\x30\x02\x00',
+            b'\x23\x00\x00\x00\x00\x00\x00\x00\x23\x00\x00\x00\x00\x00\x00\x00'
+            b'NV21\x00\x00\x00\x00\x18\x38\x02\x00',
+        ),
     'vendor/lib/libamlaudiohal@7.0.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
     (
