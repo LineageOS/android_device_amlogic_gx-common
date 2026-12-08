@@ -193,8 +193,8 @@ vendor/lib/vendor.amlogic.hardware.systemcontrol@1.0.so
 vendor/lib/vendor.amlogic.hardware.systemcontrol@1.1.so
 vendor/lib/vendor.amlogic.hardware.tvserver@1.0.so
 
-## TEE
-vendor/lib/libteec.so
+## TEE - from adt2-user 9 PTT5.190307.001 5360859 dev-keys
+vendor/lib/libteec.so|41824fca98d1edb7dfa45755f2e3ce7686b99339
 
 ## Thermal
 vendor/bin/hw/android.hardware.thermal-service.droidlogic
