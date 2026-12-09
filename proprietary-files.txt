@@ -86,8 +86,8 @@ vendor/etc/gralloc/gpu.xml|e26e101b11a9987c056f92be51e39f6415c787cd
 vendor/etc/gralloc/vpu.xml|96f43f37d82f2258b1a2e14bfb05468a9209e84f
 vendor/etc/init/android.hardware.graphics.allocator@4.0-service.rc|0417d92e52088b42081845eddd3eecdba4213370
 vendor/lib/egl/libGLES_mali.so|21b8cb944eaa331197608041df2844f8c1a1b82a
-vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so|56d18ac619f45633bd317a9d3bf661e48070e502
-vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so|e76d463c264717b2acee424575c5665f27dbecc9
+vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so|56d18ac619f45633bd317a9d3bf661e48070e502|62bedd5c37e92913481481097a7eb35be4999255
+vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so|e76d463c264717b2acee424575c5665f27dbecc9|478c8b95bb4b22a2b4c209c83a99e50cd9c49054
 vendor/lib/arm.graphics-V3-ndk.so|31320ae60c981caeabfb9608c766b60f35d5b90c
 vendor/lib/libamgralloc_ext.so|d01b519a40d21b81ddfe16467c68691d2d049bc9
 
