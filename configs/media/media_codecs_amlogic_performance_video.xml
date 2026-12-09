@@ -63,11 +63,11 @@
             <Limit name="measured-frame-rate-640x360" range="250-251" />
             <Limit name="measured-frame-rate-1280x720" range="251-252" />
             <Limit name="measured-frame-rate-1920x1080" range="220-221" />
-            <Limit name="measured-frame-rate-3840x2160" range="86-87" />
-            <Limit name="performance-point-3840x2160" range="60-60" />
+            <Limit name="measured-frame-rate-3840x2160" range="30-31" />
+            <Limit name="performance-point-3840x2160" range="30-30" />
         </MediaCodec>
         <MediaCodec name="c2.amlogic.vp9.decoder.secure" type="video/x-vnd.on2.vp9" update="true">
-            <Limit name="performance-point-3840x2160" range="60-60" />
+            <Limit name="performance-point-3840x2160" range="30-30" />
         </MediaCodec>
 
         <!--Ext -->
