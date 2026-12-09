@@ -44,6 +44,15 @@ blob_fixups: blob_fixups_user_type = {
             b'\x23\x00\x00\x00\x00\x00\x00\x00\x23\x00\x00\x00\x00\x00\x00\x00'
             b'NV21\x00\x00\x00\x00\x18\x38\x02\x00',
         ),
+    # Count GPU_SAMPLED_IMAGE as a GPU consumer, not only GPU_DATA_BUFFER
+    (
+        'vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so',
+        'vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so',
+    ): blob_fixup()
+        .binary_regex_replace(
+            b'\x11\x44\xcc\x18\x5f\xea\xc9\x11\x22\xd4',
+            b'\x11\x44\xcc\x18\x19\xf0\x01\x2f\x22\xd1',
+        ),
     'vendor/lib/libamlaudiohal@7.0.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
     (
