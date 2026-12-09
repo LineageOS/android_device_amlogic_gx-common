@@ -20,6 +20,12 @@
     <ctl name="SPK mute" value="1" />
   </path>
 
+  <path name="speaker_fadein">
+  </path>
+
+  <path name="speaker_fadeout">
+  </path>
+
   <path name="headphone">
   </path>
 
