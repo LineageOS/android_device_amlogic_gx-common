@@ -180,12 +180,6 @@ vendor/lib/vendor.amlogic.hardware.tvserver@1.0.so
 ## TEE - from adt2-user 9 PTT5.190307.001 5360859 dev-keys
 vendor/lib/libteec.so|41824fca98d1edb7dfa45755f2e3ce7686b99339
 
-## Thermal
-vendor/bin/hw/android.hardware.thermal-service.droidlogic
-vendor/etc/init/thermal.rc
-vendor/etc/vintf/manifest/thermal.xml
-vendor/etc/thermal_info_config.json
-
 ## USB
 vendor/bin/hw/android.hardware.usb-service.droidlogic
 vendor/bin/hw/android.hardware.usb.gadget-service.droidlogic
