@@ -177,14 +177,6 @@ vendor/lib/vendor.amlogic.hardware.systemcontrol@1.0.so
 vendor/lib/vendor.amlogic.hardware.systemcontrol@1.1.so
 vendor/lib/vendor.amlogic.hardware.tvserver@1.0.so
 
-## USB
-vendor/bin/hw/android.hardware.usb-service.droidlogic
-vendor/bin/hw/android.hardware.usb.gadget-service.droidlogic
-vendor/etc/init/android.hardware.usb-service.rc
-vendor/etc/init/android.hardware.usb.gadget-service.rc
-vendor/etc/vintf/manifest/android.hardware.usb-service.xml
-vendor/etc/vintf/manifest/android.hardware.usb.gadget-service.xml
-
 ## Widevine DRM - from adt3-user 13 TTT1.230205.001 9565391 release-keys
 vendor/bin/hw/android.hardware.drm@1.4-service.widevine|43dc2c46a0742a5f9b5403a603dadc659fe6305e
 vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc|992f63e9700da29099e0590858a6becaaadb2976
