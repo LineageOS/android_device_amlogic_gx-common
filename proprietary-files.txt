@@ -81,15 +81,6 @@ vendor/lib/hw/android.hardware.graphics.mapper@4.0-impl-arm.so|e76d463c264717b2a
 vendor/lib/arm.graphics-V3-ndk.so|31320ae60c981caeabfb9608c766b60f35d5b90c
 vendor/lib/libamgralloc_ext.so|d01b519a40d21b81ddfe16467c68691d2d049bc9
 
-## HDMI CEC
-vendor/bin/hw/android.hardware.tv.hdmi.cec-service.droidlogic
-vendor/bin/hw/android.hardware.tv.hdmi.connection-service.droidlogic
-vendor/etc/init/android.hardware.tv.hdmi.cec-service.droidlogic.rc
-vendor/etc/init/android.hardware.tv.hdmi.connection-service.droidlogic.rc
-vendor/etc/vintf/manifest/android.hardware.tv.hdmi.cec-service.droidlogic.xml
-vendor/etc/vintf/manifest/android.hardware.tv.hdmi.connection-service.droidlogic.xml
-vendor/lib/libhdmi_cec.so
-
 ## Init-files
 vendor/etc/init/bluetooth.rc
 vendor/etc/init/irblaster1.rc
