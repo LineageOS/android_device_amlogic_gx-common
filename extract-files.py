@@ -37,14 +37,14 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libmeson_display_service.so': blob_fixup()
         .add_needed('libbase_shim.so')
         .add_needed('libui_shim.so'),
-    # Decode YCbCr_420_888 as NV21, the layout gralloc gives that format
     'vendor/lib/libcodec2_aml_video_decoder.so': blob_fixup()
         .binary_regex_replace(
             b'\x23\x00\x00\x00\x00\x00\x00\x00\x23\x00\x00\x00\x00\x00\x00\x00'
             b'NV12\x00\x00\x00\x00\x05\x30\x02\x00',
             b'\x23\x00\x00\x00\x00\x00\x00\x00\x23\x00\x00\x00\x00\x00\x00\x00'
             b'NV21\x00\x00\x00\x00\x18\x38\x02\x00',
-        ),
+        )
+        .replace_needed('libchrome.so', 'libchrome-v36.so'),
     # Count GPU_SAMPLED_IMAGE as a GPU consumer, not only GPU_DATA_BUFFER
     (
         'vendor/lib/hw/android.hardware.graphics.allocator@4.0-impl-arm.so',
