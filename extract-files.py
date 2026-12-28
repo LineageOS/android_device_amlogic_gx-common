@@ -54,7 +54,8 @@ blob_fixups: blob_fixups_user_type = {
             b'\x11\x44\xcc\x18\x19\xf0\x01\x2f\x22\xd1',
         ),
     'vendor/lib/libamlaudiohal@7.0.so': blob_fixup()
-        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
+        .replace_needed('android.media.audio.common.types-V2-cpp.so', 'android.media.audio.common.types-V6-cpp.so')
+        .remove_needed('libaudiofoundation.so'),
     (
         'vendor/lib/hw/camera.amlogic.so',
         'vendor/lib/libscreencontrolservice.so'
